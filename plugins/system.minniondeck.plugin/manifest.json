@@ -1,0 +1,119 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "Actions": [
+    {
+      "Icon": "imgs/icon/open.svg",
+      "Name": "Open",
+      "States": [
+        {
+          "Image": "imgs/open.png"
+        }
+      ],
+      "Tooltip": "Open applications, files, or folders",
+      "UUID": "com.minniondeck.system.open",
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false
+    },
+    {
+      "Icon": "imgs/icon/close.png",
+      "Name": "Close",
+      "States": [
+        {
+          "Image": "imgs/close.png"
+        }
+      ],
+      "Tooltip": "Close running applications",
+      "UUID": "com.minniondeck.system.close",
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false
+    },
+    {
+      "Icon": "imgs/icon/web.png",
+      "Name": "Website",
+      "States": [
+        {
+          "Image": "imgs/web.png"
+        }
+      ],
+      "Tooltip": "Open websites and URLs",
+      "UUID": "com.minniondeck.system.website",
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false
+    },
+    {
+      "Icon": "imgs/icon/hotkey.png",
+      "Name": "Hotkey",
+      "States": [
+        {
+          "Image": "imgs/hotkey.png"
+        }
+      ],
+      "Tooltip": "Send keyboard shortcuts",
+      "UUID": "com.minniondeck.system.hotkey",
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false
+    },
+    {
+      "Icon": "imgs/icon/hotkey_switch.png",
+      "Name": "Hotkey Switch",
+      "States": [
+        {
+          "Image": "imgs/hotkey_switch.png"
+        }
+      ],
+      "Tooltip": "Toggle between two hotkeys",
+      "UUID": "com.minniondeck.system.hotkey_switch",
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false
+    },
+    {
+      "Icon": "imgs/icon/text.png",
+      "Name": "Text",
+      "States": [
+        {
+          "Image": "imgs/text.png"
+        }
+      ],
+      "Tooltip": "Type predefined text",
+      "UUID": "com.minniondeck.system.text",
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false
+    },
+    {
+      "Icon": "imgs/icon/multimedia.svg",
+      "Name": "Multimedia",
+      "States": [
+        {
+          "Image": "imgs/multimedia.png"
+        }
+      ],
+      "Tooltip": "Control media playback",
+      "UUID": "com.minniondeck.system.multimedia",
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false
+    }
+  ],
+  "Author": "MinnionDeck",
+  "Category": "System",
+  "CategoryIcon": "imgs/category_icon",
+  "CodePath": "plugin.py",
+  "Description": "Essential system actions for Stream Deck - open apps, websites, hotkeys, text, and multimedia controls.",
+  "Icon": "imgs/plugin_icon",
+  "Name": "System",
+  "Version": "1.0.0",
+  "UUID": "com.minniondeck.system",
+  "SDKVersion": 2,
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    },
+    {
+      "Platform": "mac", 
+      "MinimumVersion": "10.15"
+    }
+  ],
+  "Software": {
+    "MinimumVersion": "6.0"
+  }
+}
